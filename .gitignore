@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+
+# Raw camera footage and render caches: too large for git (GitHub caps files at 100 MB).
+# Keep the originals on your drive; only small, final exports belong in the repo.
+footage/
+*.mov
+*.MOV
+*.mkv
+video/cache/
+video/tmp/
+
+# impeccable scratch (review captures, decision-page mocks, question state)
+.impeccable/review/
+.impeccable/mocks/
+.impeccable/questions/
+
+# Local tool settings
+.claude/settings.local.json
+
+# OS clutter
+Thumbs.db
+desktop.ini
+.DS_Store
