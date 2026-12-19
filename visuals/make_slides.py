@@ -166,7 +166,10 @@ class Plate:
         self.ax.add_line(Line2D([x0, x1], [y, y], color=color, lw=lw))
 
     def save(self, name):
-        self.fig.savefig(os.path.join(HERE, name), dpi=100, facecolor=PAPER)
+        # PLATE_DPI=200 PLATE_OUT=<dir> renders the same plates at 4K for the video's camera moves
+        out = os.environ.get("PLATE_OUT", HERE)
+        os.makedirs(out, exist_ok=True)
+        self.fig.savefig(os.path.join(out, name), dpi=int(os.environ.get("PLATE_DPI", 100)), facecolor=PAPER)
         plt.close(self.fig)
 
 
