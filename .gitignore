@@ -32,3 +32,11 @@ video/cache/
 video/tmp/
 video/out/*.mp4
 video/out/*.wav
+
+# v2 documentary edit: Remotion deps/assets, stock media, model checkpoints
+video/remotion/node_modules/
+video/remotion/public/
+video/remotion/out/
+video/stock/raw/
+video/stock/img/
+video/checkpoints/
