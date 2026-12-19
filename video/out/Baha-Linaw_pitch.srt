@@ -1,432 +1,432 @@
 1
-00:00:00,234 --> 00:00:03,889
+00:00:00,204 --> 00:00:03,859
 Kapag bumaha dito sa Miag-ao,
 hindi lang bahay ang nalulubog.
 
 2
-00:00:03,929 --> 00:00:06,126
+00:00:03,899 --> 00:00:06,096
 Pati ang tubig na iniinom natin.
 
 3
-00:00:06,910 --> 00:00:13,389
+00:00:06,880 --> 00:00:13,359
 In 2021, three rivers in Miag-ao overflowed
 and flash floods hit more than 40 barangays.
 
 4
-00:00:13,770 --> 00:00:17,990
+00:00:13,740 --> 00:00:17,960
 Pagkatapos ng baha, the water from
 wells and pumps turns brown and turbid,
 
 5
-00:00:18,030 --> 00:00:20,525
+00:00:18,000 --> 00:00:20,495
 and the risk of waterborne disease goes up.
 
 6
-00:00:20,917 --> 00:00:23,840
+00:00:20,887 --> 00:00:23,810
 My name is Michael Vale,
 and this is Baha-Linaw,
 
 7
-00:00:23,880 --> 00:00:26,605
+00:00:23,850 --> 00:00:26,575
 a flood-resilient water
 station for Barangay Mat-y,
 
 8
-00:00:26,645 --> 00:00:28,687
+00:00:26,615 --> 00:00:28,657
 built on particle technology.
 
 9
-00:00:29,443 --> 00:00:32,959
+00:00:29,413 --> 00:00:32,901
 Our target community is
 Barangay Mat-y here in Miag-ao.
 
 10
-00:00:32,998 --> 00:00:34,455
+00:00:32,941 --> 00:00:34,437
 About 2,000 people.
 
 11
-00:00:34,495 --> 00:00:37,179
+00:00:34,477 --> 00:00:37,154
 Most households get their
 water from deep wells,
 
 12
-00:00:37,219 --> 00:00:38,486
+00:00:37,194 --> 00:00:38,565
 hand pumps, and springs.
 
 13
-00:00:38,777 --> 00:00:42,006
+00:00:38,605 --> 00:00:41,839
 And those are exactly the sources
 that floodwater contaminates.
 
 14
-00:00:42,611 --> 00:00:46,513
+00:00:41,879 --> 00:00:45,770
 DOH reports leptospirosis spikes
 weeks after every major flood,
 
 15
-00:00:46,553 --> 00:00:50,143
+00:00:45,810 --> 00:00:49,507
 and diarrhea outbreaks in evacuation
 centers are a known risk.
 
 16
-00:00:50,183 --> 00:00:51,233
+00:00:49,547 --> 00:00:50,604
 So the problem is clear.
 
 17
-00:00:51,273 --> 00:00:54,991
+00:00:50,644 --> 00:00:54,398
 Walang malinis at sapat na tubig
 right when people need it most.
 
 18
-00:00:55,484 --> 00:00:56,507
+00:00:55,130 --> 00:00:56,229
 Here's the system.
 
 19
-00:00:56,547 --> 00:01:00,389
+00:00:56,269 --> 00:01:00,130
 Raw water is pumped up to an elevated head
 tank and from there everything flows by
 
 20
-00:01:00,429 --> 00:01:03,642
+00:01:00,170 --> 00:01:03,373
 gravity so we don't need
 electricity once the tank is full.
 
 21
-00:01:03,681 --> 00:01:06,856
+00:01:03,413 --> 00:01:06,579
 First, a small drip feeder adds
 alum which is our coagulant.
 
 22
-00:01:06,896 --> 00:01:10,710
+00:01:06,620 --> 00:01:10,424
 The water passes through a baffled drum
 where gentle mixing grows the tiny particles
 
 23
-00:01:10,750 --> 00:01:11,955
+00:01:10,464 --> 00:01:11,665
 into bigger flocs.
 
 24
-00:01:11,995 --> 00:01:17,191
+00:01:11,705 --> 00:01:16,925
 Next it goes up through two settling tanks
 made from recycled 1,000-liter IBC totes
 
 25
-00:01:17,231 --> 00:01:18,725
+00:01:16,965 --> 00:01:18,499
 where the flocs settle out.
 
 26
-00:01:18,765 --> 00:01:21,604
+00:01:18,539 --> 00:01:21,370
 The clear water then passes
 through a slow sand filter,
 
 27
-00:01:21,644 --> 00:01:25,003
+00:01:21,410 --> 00:01:25,017
 gets a small dose of chlorine and
 goes to a storage tank with faucets.
 
 28
-00:01:25,043 --> 00:01:28,472
+00:01:25,057 --> 00:01:28,478
 The whole station sits on a platform
 above the historical flood level.
 
 29
-00:01:29,106 --> 00:01:33,920
+00:01:29,138 --> 00:01:33,938
 The core ChE 134 principle here is gravity
 sedimentation governed by Stokes' law.
 
 30
-00:01:33,960 --> 00:01:37,321
+00:01:33,978 --> 00:01:37,330
 A particle's settling velocity is proportional
 to the density difference and to the
 
 31
-00:01:37,361 --> 00:01:38,375
+00:01:37,370 --> 00:01:38,382
 diameter squared.
 
 32
-00:01:38,743 --> 00:01:40,685
+00:01:38,899 --> 00:01:40,855
 That squared term is the key.
 
 33
-00:01:40,725 --> 00:01:42,807
+00:01:40,895 --> 00:01:42,971
 Flood water is full of fine silt and clay,
 
 34
-00:01:42,847 --> 00:01:47,212
+00:01:43,011 --> 00:01:47,364
 a few microns or smaller, and those settle
 so slowly that they basically never leave
 
 35
-00:01:47,252 --> 00:01:47,965
+00:01:47,404 --> 00:01:48,116
 the water.
 
 36
-00:01:48,268 --> 00:01:50,927
+00:01:48,497 --> 00:01:51,150
 Coagulation and flocculation
 make the particles bigger,
 
 37
-00:01:50,968 --> 00:01:52,974
+00:01:51,190 --> 00:01:53,191
 and since velocity scales with d²,
 
 38
-00:01:53,014 --> 00:01:57,151
+00:01:53,231 --> 00:01:57,358
 even a 100-fold increase in size gives
 us a 10,000-fold jump in settling speed.
 
 39
-00:01:57,559 --> 00:02:00,197
+00:01:57,834 --> 00:02:00,465
 Why not a cyclone or centrifuge?
 
 40
-00:02:00,237 --> 00:02:03,007
+00:02:00,505 --> 00:02:03,269
 These particles are too fine
 for a small hydrocyclone,
 
 41
-00:02:03,047 --> 00:02:04,553
+00:02:03,309 --> 00:02:04,810
 and both need continuous power,
 
 42
-00:02:04,593 --> 00:02:06,879
+00:02:04,850 --> 00:02:07,131
 which is exactly what
 fails during a typhoon.
 
 43
-00:02:07,501 --> 00:02:09,762
+00:02:07,823 --> 00:02:10,177
 Let me walk you through
 the main calculation.
 
 44
-00:02:09,802 --> 00:02:11,944
+00:02:10,217 --> 00:02:12,353
 Our flow rate is 15 cubic meters per day,
 
 45
-00:02:11,984 --> 00:02:17,109
+00:02:12,393 --> 00:02:17,504
 enough for drinking and cooking water for
 all of Mat-y or 0.625 cubic meters per hour,
 
 46
-00:02:17,149 --> 00:02:18,458
+00:02:17,544 --> 00:02:18,851
 running 24 hours.
 
 47
-00:02:19,035 --> 00:02:22,073
+00:02:19,248 --> 00:02:22,279
 Using Stokes' law at 28 degrees Celsius,
 
 48
-00:02:22,113 --> 00:02:26,615
+00:02:22,319 --> 00:02:26,808
 I assume a typical alum floc that is 200
 microns across with an effective density,
 
 49
-00:02:26,655 --> 00:02:31,422
+00:02:26,848 --> 00:02:31,603
 only 20 kilograms per cubic meter heavier
 than water because flocs are mostly water.
 
 50
-00:02:31,672 --> 00:02:35,736
+00:02:31,972 --> 00:02:35,903
 That gives a settling velocity
 of about 1.9 meters per hour.
 
 51
-00:02:35,776 --> 00:02:37,711
+00:02:35,943 --> 00:02:37,874
 The Reynolds number is about 0.12,
 
 52
-00:02:37,751 --> 00:02:40,250
+00:02:37,914 --> 00:02:40,407
 below 1, so Stokes' law is valid.
 
 53
-00:02:40,581 --> 00:02:45,400
+00:02:40,852 --> 00:02:45,658
 Applying a safety factor of 2, the maximum
 overflow rate is about 0.9 meters per hour,
 
 54
-00:02:45,440 --> 00:02:49,672
+00:02:45,698 --> 00:02:49,919
 so the required area is Q
 over v or 0.67 square meters.
 
 55
-00:02:50,309 --> 00:02:53,033
+00:02:50,341 --> 00:02:53,058
 One IBC tote gives 1.2 square meters,
 
 56
-00:02:53,073 --> 00:02:56,839
+00:02:53,098 --> 00:02:56,854
 which brings the actual upflow
 velocity down to 0.52 meters per hour,
 
 57
-00:02:56,879 --> 00:02:58,998
+00:02:56,894 --> 00:02:59,008
 comfortably below the floc settling speed.
 
 58
-00:02:59,728 --> 00:03:04,526
+00:02:59,745 --> 00:03:04,531
 For resources, at an assumed alum
 dose of 30 milligrams per liter,
 
 59
-00:03:04,566 --> 00:03:06,272
+00:03:04,571 --> 00:03:06,271
 which we'd confirm with a jar test,
 
 60
-00:03:06,312 --> 00:03:08,941
+00:03:06,311 --> 00:03:08,934
 we need about 450 grams of alum a day,
 
 61
-00:03:08,981 --> 00:03:13,243
+00:03:08,974 --> 00:03:13,225
 and we produce about 3 kilograms of dry
 sludge a day at a design turbidity load.
 
 62
-00:03:13,558 --> 00:03:17,863
+00:03:13,548 --> 00:03:17,841
 For the slow sand filter, at a
 filtration rate of 0.2 meters per hour,
 
 63
-00:03:17,903 --> 00:03:19,854
+00:03:17,881 --> 00:03:19,826
 we need about 3.1 square meters,
 
 64
-00:03:19,894 --> 00:03:21,037
+00:03:19,866 --> 00:03:21,008
 split into two beds.
 
 65
-00:03:21,297 --> 00:03:25,378
+00:03:21,488 --> 00:03:25,559
 Kozeny-Carman gives a clean-bed
 headloss of only about 9 centimeters,
 
 66
-00:03:25,654 --> 00:03:27,028
+00:03:25,833 --> 00:03:27,418
 so gravity alone is enough.
 
 67
-00:03:27,068 --> 00:03:28,771
+00:03:27,458 --> 00:03:29,158
 No pump is needed for filtration.
 
 68
-00:03:29,462 --> 00:03:32,143
+00:03:29,812 --> 00:03:32,486
 There are three variables
 the operator controls.
 
 69
-00:03:32,183 --> 00:03:34,802
+00:03:32,526 --> 00:03:35,183
 One, the coagulant dose: too
 little gives small flocs,
 
 70
-00:03:34,842 --> 00:03:37,818
+00:03:35,223 --> 00:03:38,245
 and too much wastes alum and
 can restabilize the particles.
 
 71
-00:03:38,468 --> 00:03:42,975
+00:03:38,707 --> 00:03:43,357
 Two, the flow rate: push it higher and the
 overflow rate exceeds the floc settling
 
 72
-00:03:43,015 --> 00:03:43,423
+00:03:43,397 --> 00:03:43,814
 speed.
 
 73
-00:03:43,463 --> 00:03:46,738
+00:03:43,854 --> 00:03:47,162
 Three, the sand size:
 finer sand filters better,
 
 74
-00:03:46,778 --> 00:03:48,006
+00:03:47,202 --> 00:03:48,557
 but raises the headloss.
 
 75
-00:03:48,267 --> 00:03:49,522
+00:03:48,597 --> 00:03:49,849
 And that is a trade-off.
 
 76
-00:03:50,026 --> 00:03:52,748
+00:03:50,255 --> 00:03:52,970
 The biggest uncertainty is
 the floc size and density,
 
 77
-00:03:52,788 --> 00:03:56,540
+00:03:53,010 --> 00:03:56,788
 since I assumed them, so a jar test
 with real floodwater comes first.
 
 78
-00:03:57,323 --> 00:04:01,727
+00:03:57,302 --> 00:04:01,748
 And one honest limitation, this system
 removes particles and pathogens,
 
 79
-00:04:02,002 --> 00:04:04,609
+00:04:01,788 --> 00:04:04,350
 but not dissolved chemicals
 like fuel or pesticides.
 
 80
-00:04:04,649 --> 00:04:05,970
+00:04:04,390 --> 00:04:05,659
 Hindi siya magic.
 
 81
-00:04:06,442 --> 00:04:10,901
+00:04:06,499 --> 00:04:10,946
 It can be operated by the barangay's existing
 water association or by trained barangay
 
 82
-00:04:10,941 --> 00:04:11,774
+00:04:10,986 --> 00:04:11,818
 health workers.
 
 83
-00:04:12,270 --> 00:04:13,639
+00:04:12,161 --> 00:04:13,527
 Everything is local.
 
 84
-00:04:13,679 --> 00:04:16,833
+00:04:13,567 --> 00:04:16,767
 used IBC totes, hollow blocks, river sand,
 
 85
-00:04:16,873 --> 00:04:19,722
+00:04:16,807 --> 00:04:19,650
 PVC pipes, and alum from
 any agri-supply store.
 
 86
-00:04:20,255 --> 00:04:22,862
+00:04:20,119 --> 00:04:22,719
 The success indicator is simple.
 
 87
-00:04:22,902 --> 00:04:27,335
+00:04:22,759 --> 00:04:27,179
 Treated water below 5 NTU and a free chlorine
 residual of 0.3 to 1.5 milligrams per
 
 88
-00:04:27,375 --> 00:04:31,235
+00:04:27,219 --> 00:04:31,187
 liter, both from the Philippine
 National Standards for Drinking Water.
 
 89
-00:04:31,275 --> 00:04:34,437
+00:04:31,227 --> 00:04:34,380
 checked daily with a turbidity
 tube and a chlorine test kit.
 
 90
-00:04:35,035 --> 00:04:38,370
+00:04:35,004 --> 00:04:38,339
 So with a few totes, some
 sand and Stokes' law,
 
 91
-00:04:38,668 --> 00:04:41,995
+00:04:38,637 --> 00:04:41,964
 Barangay Mat-y can have clean
 water even after flood.
 
 92
-00:04:42,344 --> 00:04:46,875
+00:04:42,313 --> 00:04:46,844
 The next step is a jar test and a
 pilot run with real floodwater.
 
 93
-00:04:47,198 --> 00:04:51,632
+00:04:47,167 --> 00:04:51,601
 Salamat and let's make malinis na tubig
 the first thing that comes back after the
 
 94
-00:04:51,672 --> 00:04:52,205
+00:04:51,641 --> 00:04:52,174
 baha.
 
