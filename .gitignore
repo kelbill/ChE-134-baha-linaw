@@ -23,3 +23,12 @@ video/tmp/
 Thumbs.db
 desktop.ini
 .DS_Store
+
+# Raw recordings from the user (kept on disk, not in git)
+clips/
+
+# Video edit intermediates and renders
+video/cache/
+video/tmp/
+video/out/*.mp4
+video/out/*.wav
