@@ -7,6 +7,7 @@
 
 > **Recording tips**
 > - Record each **SCENE separately**, as its own clip or with a 2-second pause between scenes. That makes editing much easier.
+> - Scenes 4 to 8 are split into short **takes** (4A, 4B, ...), each about 5 to 15 seconds. Record them one at a time; I'll join them in the edit, so a mistake only costs you one take.
 > - Keep the phone **horizontal (landscape)**, at eye level, facing a window for light, in a quiet room.
 > - Read it in your own voice and rephrase anything that doesn't sound like you. The rubric wants the reasoning **"in your own words"**, so feel free to paraphrase.
 > - You only need to be on camera for Scenes 1 and 9. For the other scenes, audio only is fine. You can keep the camera on anyway, and I'll decide whether to use a small corner bubble.
@@ -44,9 +45,27 @@ Walang itatapon sa ilog. The sludge from the bottom of the settlers is drained t
 
 ## SCENE 4: Engineering principles (1:45–2:25) · VOICEOVER
 
-**NARRATION:**
-The core ChE 134 principle here is gravity sedimentation, governed by Stokes' law. A particle's settling velocity is proportional to the density difference and to the diameter squared. That squared term is the key. Floodwater is full of fine silt and clay, a few microns or smaller, and those settle so slowly that they basically never leave the water. Coagulation and flocculation make the particles bigger, and since velocity scales with d², even a hundred-fold increase in size gives us a ten-thousand-fold jump in settling speed.
-Why not a cyclone or a centrifuge? These particles are too fine for a small hydrocyclone, and both need continuous power, which is exactly what fails during a typhoon. And why not send the water straight to the sand filter? Muddy water would clog it in days. So settling first, then filtration, is the right pairing.
+Record each take on its own. Pause, look up, then start the next one. Re-do only the take you stumble on.
+
+**Take 4A** (about 12 s)  
+The core ChE 134 principle here is gravity sedimentation, governed by Stokes' law. A particle's settling velocity is proportional to the density difference and to the diameter squared.  
+*On screen: Stokes' law equation (plate 4)*
+
+**Take 4B** (about 13 s)  
+That squared term is the key. Floodwater is full of fine silt and clay, a few microns or smaller, and those settle so slowly that they basically never leave the water.  
+*On screen: clay and silt bars on the log chart*
+
+**Take 4C** (about 11 s)  
+Coagulation and flocculation make the particles bigger, and since velocity scales with d², even a hundred-fold increase in size gives us a ten-thousand-fold jump in settling speed.  
+*On screen: alum floc bar; jar-test drawing*
+
+**Take 4D** (about 12 s)  
+Why not a cyclone or a centrifuge? These particles are too fine for a small hydrocyclone, and both need continuous power, which is exactly what fails during a typhoon.  
+*On screen: alternatives table, hydrocyclone row (plate 5)*
+
+**Take 4E** (about 11 s)  
+And why not send the water straight to the sand filter? Muddy water would clog it in days. So settling first, then filtration, is the right pairing.  
+*On screen: alternatives table, selected row*
 
 **[EDIT: Stokes' law equation, the d² animation, and a comparison table of the alternatives]**
 
@@ -54,20 +73,55 @@ Why not a cyclone or a centrifuge? These particles are too fine for a small hydr
 
 ## SCENE 5: Quantitative design, Calc 1 (narrated in full) (2:25–3:20) · VOICEOVER
 
-**NARRATION:**
-Let me walk you through the main calculation. Our flow rate is 15 cubic meters per day, enough for drinking and cooking water for all of Mat-y, or 0.625 cubic meters per hour, running 24 hours.
-Using Stokes' law at 28 degrees Celsius, I assume a typical alum floc that is 200 microns across with an effective density only 20 kg per cubic meter heavier than water, because flocs are mostly water. That gives a settling velocity of about 1.9 meters per hour. The Reynolds number is 0.12, below 1, so Stokes' law is valid.
-Applying a safety factor of 2, the maximum overflow rate is about 0.9 meters per hour, so the required area is Q over v, or 0.67 square meters. One IBC tote gives 1.2 square meters, which brings the actual upflow velocity down to 0.52 meters per hour, comfortably below the floc settling speed.
-Compare that with silt that hasn't been coagulated: at 5 microns it settles at only 0.1 meters per hour, so it gets carried out of the tank. That's why the coagulation step is not optional. We use **two** totes in parallel so one can be drained of sludge while the other keeps running.
+Record each take on its own. Pause, look up, then start the next one. Re-do only the take you stumble on.
 
-**[EDIT: full calc screen with color tags: LITERATURE / ASSUMPTION / CALCULATED]**
+**Take 5A** (about 15 s)  
+Let me walk you through the main calculation. Our flow rate is 15 cubic meters per day, enough for drinking and cooking water for all of Mat-y, or 0.625 cubic meters per hour, running 24 hours.  
+*On screen: calc 1, line 1 (plate 6)*
+
+**Take 5B** (about 15 s)  
+Using Stokes' law at 28 degrees Celsius, I assume a typical alum floc that is 200 microns across with an effective density only 20 kg per cubic meter heavier than water, because flocs are mostly water.  
+*On screen: calc 1, lines 2–3*
+
+**Take 5C** (about 10 s)  
+That gives a settling velocity of about 1.9 meters per hour. The Reynolds number is 0.12, below 1, so Stokes' law is valid.  
+*On screen: calc 1, lines 4–5*
+
+**Take 5D** (about 12 s)  
+Applying a safety factor of 2, the maximum overflow rate is about 0.9 meters per hour, so the required area is Q over v, or 0.67 square meters.  
+*On screen: calc 1, lines 6–7*
+
+**Take 5E** (about 10 s)  
+One IBC tote gives 1.2 square meters, which brings the actual upflow velocity down to 0.52 meters per hour, comfortably below the floc settling speed.  
+*On screen: calc 1, line 8; CAD settler close-up*
+
+**Take 5F** (about 14 s)  
+Compare that with silt that hasn't been coagulated: at 5 microns it settles at only 0.1 meters per hour, so it gets carried out of the tank. That's why the coagulation step is not optional.  
+*On screen: calc 1, line 9*
+
+**Take 5G** (about 7 s)  
+We use **two** totes in parallel so one can be drained of sludge while the other keeps running.  
+*On screen: CAD: the two IBC settlers*
+
+**[EDIT: full calc screen with the status key: assumption / literature / calculated]**
 
 ---
 
 ## SCENE 6: Calcs 2 & 3 (shown on screen, brief narration) (3:20–3:45) · VOICEOVER
 
-**NARRATION:**
-For resources: at an assumed alum dose of 30 milligrams per liter, which we'd confirm with a jar test, we need about 450 grams of alum a day, and we produce about 3 kilograms of dry sludge a day at a design turbidity load. For the slow sand filter, at a filtration rate of 0.2 meters per hour we need about 3.1 square meters, split into two beds. Kozeny–Carman gives a clean-bed headloss of only about 9 centimeters, so gravity alone is enough. No pump is needed for filtration.
+Record each take on its own. Pause, look up, then start the next one. Re-do only the take you stumble on.
+
+**Take 6A** (about 18 s)  
+For resources: at an assumed alum dose of 30 milligrams per liter, which we'd confirm with a jar test, we need about 450 grams of alum a day, and we produce about 3 kilograms of dry sludge a day at a design turbidity load.  
+*On screen: calc 2 (plate 7)*
+
+**Take 6B** (about 10 s)  
+For the slow sand filter, at a filtration rate of 0.2 meters per hour we need about 3.1 square meters, split into two beds.  
+*On screen: calc 3, lines 1–3 (plate 8)*
+
+**Take 6C** (about 9 s)  
+Kozeny–Carman gives a clean-bed headloss of only about 9 centimeters, so gravity alone is enough. No pump is needed for filtration.  
+*On screen: calc 3, lines 5–7*
 
 **[EDIT: Calc 2 and Calc 3 screens]**
 
@@ -75,16 +129,45 @@ For resources: at an assumed alum dose of 30 milligrams per liter, which we'd co
 
 ## SCENE 7: Design variables and limitations (3:45–4:10) · VOICEOVER
 
-**NARRATION:**
-There are three variables the operator controls. One, the coagulant dose: too little gives small flocs, and too much wastes alum and can restabilize the particles. Two, the flow rate: push it higher and the overflow rate exceeds the floc settling speed. Three, the sand size: finer sand filters better but raises the headloss, and that is a trade-off.
-The biggest uncertainty is the floc size and density, since I assumed them, so a jar test with real floodwater comes first. And one honest limitation: this system removes particles and pathogens, but not dissolved chemicals like fuel or pesticides. Hindi siya magic.
+Record each take on its own. Pause, look up, then start the next one. Re-do only the take you stumble on.
+
+**Take 7A** (about 11 s)  
+There are three variables the operator controls. One, the coagulant dose: too little gives small flocs, and too much wastes alum and can restabilize the particles.  
+*On screen: variables table, alum row (plate 9)*
+
+**Take 7B** (about 14 s)  
+Two, the flow rate: push it higher and the overflow rate exceeds the floc settling speed. Three, the sand size: finer sand filters better but raises the headloss, and that is a trade-off.  
+*On screen: variables table, flow and sand rows*
+
+**Take 7C** (about 9 s)  
+The biggest uncertainty is the floc size and density, since I assumed them, so a jar test with real floodwater comes first.  
+*On screen: limits list, line 1*
+
+**Take 7D** (about 9 s)  
+And one honest limitation: this system removes particles and pathogens, but not dissolved chemicals like fuel or pesticides. Hindi siya magic.  
+*On screen: limits list, line 2*
 
 ---
 
 ## SCENE 8: Humanitarian value and feasibility (4:10–4:35) · VOICEOVER
 
-**NARRATION:**
-The station runs year-round, so the sand filter's biological layer is already mature when the flood comes. It can be operated by the barangay's existing water association (BAWASA) or by trained barangay health workers. Everything is local: used IBC totes, hollow blocks, river sand, PVC pipes, and alum from any agri-supply store. The success indicator is simple: treated water below 5 NTU and a free chlorine residual of 0.3 to 1.5 milligrams per liter, both from the Philippine National Standards for Drinking Water, checked daily with a turbidity tube and a chlorine test kit. Over the long term, we'd track whether diarrhea cases at the health center drop after floods.
+Record each take on its own. Pause, look up, then start the next one. Re-do only the take you stumble on.
+
+**Take 8A** (about 14 s)  
+The station runs year-round, so the sand filter's biological layer is already mature when the flood comes. It can be operated by the barangay's existing water association (BAWASA) or by trained barangay health workers.  
+*On screen: feasibility, Operate (plate 10)*
+
+**Take 8B** (about 7 s)  
+Everything is local: used IBC totes, hollow blocks, river sand, PVC pipes, and alum from any agri-supply store.  
+*On screen: feasibility, Source locally; CAD overview*
+
+**Take 8C** (about 17 s)  
+The success indicator is simple: treated water below 5 NTU and a free chlorine residual of 0.3 to 1.5 milligrams per liter, both from the Philippine National Standards for Drinking Water, checked daily with a turbidity tube and a chlorine test kit.  
+*On screen: Table 2, measures of success*
+
+**Take 8D** (about 7 s)  
+Over the long term, we'd track whether diarrhea cases at the health center drop after floods.  
+*On screen: Table 2, last row*
 
 ---
 
