@@ -97,6 +97,13 @@ def main():
     music *= g[:, None]
 
     mix = music + vo[:, None]
+    # transition whooshes and chapter hits from sfx.py (Remotion cut), if built
+    sfx_p = os.path.join(HERE, "cache", "sfx.wav")
+    if os.path.exists(sfx_p) and os.environ.get("NO_SFX") != "1":
+        sfx, _ = sf.read(sfx_p, dtype="float32")
+        sfx = sfx[:N] if len(sfx) >= N else np.vstack([sfx, np.zeros((N - len(sfx), 2), np.float32)])
+        mix = mix + sfx
+        print("sfx added")
     # loudness to -16 LUFS, then a true-peak safe limiter pass in ffmpeg
     mix *= 10 ** ((-16.0 - meter.integrated_loudness(mix)) / 20)
     tmp = os.path.join(HERE, "cache", "mix_pre.wav")
